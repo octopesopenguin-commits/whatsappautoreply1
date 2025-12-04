@@ -1,0 +1,5 @@
+{
+  "name": "WhatsApp Auto-Reply Manager",
+  "description": "A dashboard to configure and simulate WhatsApp auto-replies. This application provides a user interface to manage auto-reply messages and offers guidance on setting up the necessary backend infrastructure for a real-world implementation.",
+  "requestFramePermissions": []
+}
